@@ -1,0 +1,7 @@
+.nav-link .active {
+    color: primary;
+}
+
+.nav-item {
+    float: right;
+}
